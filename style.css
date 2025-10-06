@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: content-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    height: 100hv;
+    padding: 20px 0;
+}
+
+button {
+    background-origin: padding-box;
+    border-radius: 25px;
+    background-color: black;
+    color: white;
+    font-weight: 700;
+    padding: 12px;
+    cursor: pointer;
+    
+}
+
+.lightBtn {
+    background: white;
+    color: black;
+}
+
+.darkBtn {
+    background: black;
+    color: white;
+}
+.blueBtn {
+    background: blue;
+    color: white;
+}
+
+.lightBtn:hover {
+    background: black;
+    color: white;
+}
+
+.darkBtn:hover {
+    background: gold;
+    color: black;
+}
